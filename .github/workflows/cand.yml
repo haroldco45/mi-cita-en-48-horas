@@ -1,0 +1,14 @@
+name: candidatas
+on: { push: { branches: [candidatas] } }
+permissions: { contents: write }
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/cand.mjs
+      - run: |
+          git config user.name robot-vibras; git config user.email robot@users.noreply.github.com
+          git add cand; git commit -m "Candidatas [skip netlify]"; git push
