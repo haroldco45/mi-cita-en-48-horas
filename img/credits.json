@@ -1,14 +1,20 @@
 {
+ "hero": {
+  "title": "Old woman selling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_woman_selling.jpg",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0"
+ },
  "llamada": {
-  "title": "Public Health continues mission- COVID-19 prevention (6145622).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Public_Health_continues_mission-_COVID-19_prevention_(6145622).jpg",
-  "author": "U.S. Air Force 31FWPA by Senior Airman Kevin Sommer Giron",
-  "license": "Public domain"
+  "title": "Elderly woman multitasking on the phone while managing tasks on her laptop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_woman_multitasking_on_the_phone_while_managing_tasks_on_her_laptop.jpg",
+  "author": "Shixart1985",
+  "license": "CC BY 2.0"
  },
  "consulta": {
-  "title": "Manzanar Relocation Center, Manzanar, California. Doctor James Goto, Los Angeles physician and surg . . . - NARA - 536897.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Manzanar_Relocation_Center,_Manzanar,_California._Doctor_James_Goto,_Los_Angeles_physician_and_surg_._._._-_NARA_-_536897.jpg",
-  "author": "Clem Albers",
+  "title": "Doctor takes blood pressure.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Doctor_takes_blood_pressure.jpg",
+  "author": "Bill Branson (Photographer)",
   "license": "Public domain"
  },
  "carta": {
@@ -18,9 +24,15 @@
   "license": "CC0"
  },
  "derechos": {
-  "title": "Hogar del anciano Simacota.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Hogar_del_anciano_Simacota.JPG",
-  "author": "Manale1201",
-  "license": "CC BY-SA 4.0"
+  "title": "Elderly Couple Eating.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_Couple_Eating.jpg",
+  "author": "Bill Branson",
+  "license": "CC0"
+ },
+ "supersalud": {
+  "title": "Hospital Pablo Tobón Uribe(3)-Medellin.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hospital_Pablo_Tob%C3%B3n_Uribe(3)-Medellin.JPG",
+  "author": "SajoR",
+  "license": "CC BY-SA 2.5"
  }
 }
